@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Deine Stelle, Regale und Lesezeichen folgen dir über dein eigenes iCloud auf iPad, Apple Watch und ins Auto. Kein Konto, kein Server.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Spielt M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus und MP4. Audibles AAX‑Dateien laufen nur in der Audible‑App.",
   "Player": "Player",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Player</span> Gemacht für lange Bücher.",
   "Chapters": "Kapitel",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "Geschwindigkeit über Greenlights bei 1,0×, mit der Dauer des restlichen Buchs und Voreinstellungen von 0,7× bis 2,0×",
   "Speed": "Tempo",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Schick ein Buch vor dem Laufen auf deine Apple Watch, oder lass das iPhone in der Tasche und steuer es vom Handgelenk aus. <a href=\"apple-watch-audiobooks.html\">So funktioniert’s auf der Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Mach weiter, wo du aufgehört hast, oder stöber in deinen Regalen. Den Rest sagst du Siri.",
   "Book details": "Buchdetails",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Ändere Titel, Autor und Cover eines Buchs, mit Bildern aus Fotos oder Dateien."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Ändere Titel, Autor und Cover eines Buchs, mit Bildern aus Fotos oder Dateien.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> Die Steuerung, die ein Hörbuch braucht."
 }

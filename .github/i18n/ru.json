@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Место, где вы остановились, полки и закладки переходят на iPad, Apple Watch и в машину через ваш собственный iCloud. Без аккаунта и без сервера.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Воспроизводит M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus и MP4. Файлы AAX от Audible играют только в приложении Audible.",
   "Player": "Плеер",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Плеер</span> Создан для длинных книг.",
   "Chapters": "Главы",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "«Управление скоростью» поверх «Зелёного света» на 1,0×: сколько займёт остаток книги и готовые скорости от 0,7× до 2,0×",
   "Speed": "Скорость",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Отправьте книгу на Apple Watch перед пробежкой или оставьте iPhone в кармане и управляйте им с запястья. <a href=\"apple-watch-audiobooks.html\">Как это работает на Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Продолжайте с того же места или листайте полки, а остальное попросите у Siri.",
   "Book details": "Сведения о книге",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Меняйте название, автора и обложку книги, с картинками из Фото или Файлов."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Меняйте название, автора и обложку книги, с картинками из Фото или Файлов.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Плеер</span> Управление, которое нужно аудиокниге."
 }

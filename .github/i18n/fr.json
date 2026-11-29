@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Votre position, vos étagères et vos signets vous suivent sur iPad, Apple Watch et en voiture grâce à votre propre iCloud. Sans compte ni serveur.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Lit les formats M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus et MP4. Les fichiers AAX d’Audible ne se lisent que dans l’app Audible.",
   "Player": "Lecteur",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Lecteur</span> Fait pour les longs livres.",
   "Chapters": "Chapitres",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "Le réglage Vitesse sur Greenlights à 1,0×, avec le temps qu’il faut pour finir le livre et des préréglages de 0,7× à 2,0×",
   "Speed": "Vitesse",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Envoyez un livre sur votre Apple Watch avant de courir, ou laissez l’iPhone dans votre poche et pilotez‑le depuis votre poignet. <a href=\"apple-watch-audiobooks.html\">Comment ça marche sur Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Reprenez là où vous en étiez ou parcourez vos étagères, et demandez le reste à Siri.",
   "Book details": "Détails du livre",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Modifiez le titre, l’auteur et la couverture d’un livre, avec une image de Photos ou Fichiers."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Modifiez le titre, l’auteur et la couverture d’un livre, avec une image de Photos ou Fichiers.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Lecteur</span> Les commandes dont un livre audio a besoin."
 }

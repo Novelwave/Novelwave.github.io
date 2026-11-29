@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Tu punto, tus estanterías y tus marcadores te siguen al iPad, al Apple Watch y al coche a través de tu propio iCloud. Sin cuenta ni servidor.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Reproduce M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus y MP4. Los archivos AAX de Audible solo se reproducen en la app de Audible.",
   "Player": "Reproductor",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Reproductor</span> Hecho para libros largos.",
   "Chapters": "Capítulos",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "Los controles de velocidad sobre Greenlights a 1,0×, con lo que dura el resto del libro y velocidades predefinidas de 0,7× a 2,0×",
   "Speed": "Velocidad",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Pasa un libro a tu Apple Watch antes de salir a correr, o deja el iPhone en el bolsillo y contrólalo desde la muñeca. <a href=\"apple-watch-audiobooks.html\">Cómo funciona en el Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Sigue donde lo dejaste o explora tus estanterías, y pídele a Siri lo demás.",
   "Book details": "Detalles del libro",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Cambia el título, el autor y la portada de un libro, con imágenes de Fotos o Archivos."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Cambia el título, el autor y la portada de un libro, con imágenes de Fotos o Archivos.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Reproductor</span> Los controles que necesita un audiolibro."
 }

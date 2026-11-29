@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Locul la care ai rămas, rafturile și marcajele te urmează pe iPad, pe Apple Watch și în mașină prin propriul tău iCloud. Fără cont, fără server.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Redă M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus și MP4. Fișierele AAX de la Audible merg doar în aplicația Audible.",
   "Player": "Player",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Player</span> Făcut pentru cărți lungi.",
   "Chapters": "Capitole",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "Comenzile de viteză peste Greenlights la 1,0×, cu durata restului cărții și presetări de la 0,7× la 2,0×",
   "Speed": "Viteză",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Trimite o carte pe Apple Watch înainte de alergare, sau lasă iPhone-ul în buzunar și controlează-l de la încheietură. <a href=\"apple-watch-audiobooks.html\">Cum funcționează pe Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Continuă de unde ai rămas sau răsfoiește-ți rafturile, iar restul cere-i lui Siri.",
   "Book details": "Detaliile cărții",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Schimbă titlul, autorul și coperta unei cărți, cu imagini din Poze sau Fișiere."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Schimbă titlul, autorul și coperta unei cărți, cu imagini din Poze sau Fișiere.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> Comenzile de care are nevoie o carte audio."
 }

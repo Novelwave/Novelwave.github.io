@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Il punto in cui sei, gli scaffali e i segnalibri ti seguono su iPad, Apple Watch e in auto tramite il tuo iCloud. Nessun account, nessun server.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Riproduce M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus e MP4. I file AAX di Audible si ascoltano solo nell’app di Audible.",
   "Player": "Player",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Player</span> Fatto per i libri lunghi.",
   "Chapters": "Capitoli",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "Controlli velocità aperti su Greenlights a 1,0×, con il tempo che serve per finire il libro e le velocità predefinite da 0,7× a 2,0×",
   "Speed": "Velocità",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Manda un libro sul tuo Apple Watch prima di correre, o tieni l’iPhone in tasca e controllalo dal polso. <a href=\"apple-watch-audiobooks.html\">Come funziona su Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Riprendi da dove eri rimasto o sfoglia i tuoi scaffali, e chiedi il resto a Siri.",
   "Book details": "Dettagli del libro",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Cambia titolo, autore e copertina di un libro, con immagini da Foto o File."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Cambia titolo, autore e copertina di un libro, con immagini da Foto o File.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> I controlli di cui ha bisogno un audiolibro."
 }

@@ -25,7 +25,6 @@
   "Your place, shelves and bookmarks follow you to iPad, Apple Watch and the car through your own iCloud. No account, no server.": "Seu ponto, suas estantes e seus marcadores acompanham você no iPad, no Apple Watch e no carro pelo seu próprio iCloud. Sem conta, sem servidor.",
   "Plays M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus and MP4. Audible’s AAX files only play in Audible’s app.": "Toca M4B, M4A, MP3, AAC, FLAC, WAV, AIFF, Ogg Opus e MP4. Os arquivos AAX da Audible só tocam no app da Audible.",
   "Player": "Reprodutor",
-  "<span class=\"eyebrow\">Player</span> Made for long books.": "<span class=\"eyebrow\">Reprodutor</span> Feito para livros longos.",
   "Chapters": "Capítulos",
   "Speed Controls over Greenlights at 1.0×, with how long the rest of the book takes and presets from 0.7× to 2.0×": "Controles de Velocidade sobre Greenlights em 1,0×, com o tempo que falta para terminar o livro e velocidades predefinidas de 0,7× a 2,0×",
   "Speed": "Velocidade",
@@ -118,5 +117,6 @@
   "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Mande um livro para o Apple Watch antes de correr, ou deixe o iPhone no bolso e controle tudo pelo pulso. <a href=\"apple-watch-audiobooks.html\">Como funciona no Apple Watch</a>",
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Continue de onde parou ou navegue pelas estantes, e peça o resto à Siri.",
   "Book details": "Detalhes do livro",
-  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Mude o título, o autor e a capa de um livro, com imagens do Fotos ou do Arquivos."
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Mude o título, o autor e a capa de um livro, com imagens do Fotos ou do Arquivos.",
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Reprodutor</span> Os controles de que um audiolivro precisa."
 }
