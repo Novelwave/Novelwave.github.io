@@ -78,7 +78,6 @@
   "No subscription to play the books you own. Your library lives on your devices and in your own iCloud, and shelves you hide stay behind Face&nbsp;ID.": "Kein Abo, um die Bücher abzuspielen, die dir gehören. Deine Bibliothek lebt auf deinen Geräten und in deinem eigenen iCloud, und Regale, die du ausblendest, bleiben hinter Face&nbsp;ID.",
   "On the App Store, Novelwave’s privacy label reads “Data Not Collected”. <a class=\"text-link\" href=\"privacy.html\">Read the privacy policy</a>": "Im App Store lauten die Datenschutzangaben von Novelwave „Keine Daten erfasst“. <a class=\"text-link\" href=\"privacy.html\">Datenschutzerklärung lesen</a>",
   "From App Store reviews": "Aus Bewertungen im App Store",
-  "Start with the book you’re in the middle of.": "Fang mit dem Buch an, in dem du gerade steckst.",
   "QR code: scan with your iPhone’s camera to open Novelwave on the App Store": "QR-Code: Scanne ihn mit der Kamera deines iPhone, um Novelwave im App Store zu öffnen",
   "Requires iOS&nbsp;17, iPadOS&nbsp;17 or watchOS&nbsp;11 or later.": "Erfordert iOS&nbsp;17, iPadOS&nbsp;17 oder watchOS&nbsp;11 oder neuer.",
   "© 2026 Novelwave. Made by Mihai Petrenco.": "© 2026 Novelwave. Entwickelt von Mihai Petrenco.",
@@ -118,5 +117,6 @@
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Mach weiter, wo du aufgehört hast, oder stöber in deinen Regalen. Den Rest sagst du Siri.",
   "Book details": "Buchdetails",
   "Change a book’s title, author and cover, with artwork from Photos or Files.": "Ändere Titel, Autor und Cover eines Buchs, mit Bildern aus Fotos oder Dateien.",
-  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> Die Steuerung, die ein Hörbuch braucht."
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> Die Steuerung, die ein Hörbuch braucht.",
+  "Got audiobooks of your own?": "Hast du eigene Hörbücher?"
 }

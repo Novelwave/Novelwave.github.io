@@ -78,7 +78,6 @@
   "No subscription to play the books you own. Your library lives on your devices and in your own iCloud, and shelves you hide stay behind Face&nbsp;ID.": "Aucun abonnement pour écouter les livres que vous possédez. Votre bibliothèque vit sur vos appareils et dans votre propre iCloud, et les étagères que vous masquez restent protégées par Face&nbsp;ID.",
   "On the App Store, Novelwave’s privacy label reads “Data Not Collected”. <a class=\"text-link\" href=\"privacy.html\">Read the privacy policy</a>": "Sur l’App Store, l’étiquette de confidentialité de Novelwave indique « Données non collectées ». <a class=\"text-link\" href=\"privacy.html\">Lire la politique de confidentialité</a>",
   "From App Store reviews": "Avis de l’App Store",
-  "Start with the book you’re in the middle of.": "Commencez par le livre que vous avez en cours.",
   "QR code: scan with your iPhone’s camera to open Novelwave on the App Store": "Code QR : scannez-le avec l’appareil photo de votre iPhone pour ouvrir Novelwave sur l’App Store",
   "Requires iOS&nbsp;17, iPadOS&nbsp;17 or watchOS&nbsp;11 or later.": "Nécessite iOS&nbsp;17, iPadOS&nbsp;17 ou watchOS&nbsp;11, ou version ultérieure.",
   "© 2026 Novelwave. Made by Mihai Petrenco.": "© 2026 Novelwave. Créé par Mihai Petrenco.",
@@ -118,5 +117,6 @@
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Reprenez là où vous en étiez ou parcourez vos étagères, et demandez le reste à Siri.",
   "Book details": "Détails du livre",
   "Change a book’s title, author and cover, with artwork from Photos or Files.": "Modifiez le titre, l’auteur et la couverture d’un livre, avec une image de Photos ou Fichiers.",
-  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Lecteur</span> Les commandes dont un livre audio a besoin."
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Lecteur</span> Les commandes dont un livre audio a besoin.",
+  "Got audiobooks of your own?": "Vous avez vos propres livres audio ?"
 }

@@ -78,7 +78,6 @@
   "No subscription to play the books you own. Your library lives on your devices and in your own iCloud, and shelves you hide stay behind Face&nbsp;ID.": "Fără abonament ca să asculți cărțile pe care le ai. Biblioteca ta stă pe dispozitivele tale și în propriul tău iCloud, iar rafturile pe care le ascunzi rămân protejate de Face&nbsp;ID.",
   "On the App Store, Novelwave’s privacy label reads “Data Not Collected”. <a class=\"text-link\" href=\"privacy.html\">Read the privacy policy</a>": "În App Store, eticheta de confidențialitate a Novelwave indică „Date necolectate”. <a class=\"text-link\" href=\"privacy.html\">Citește politica de confidențialitate</a>",
   "From App Store reviews": "Din recenziile din App Store",
-  "Start with the book you’re in the middle of.": "Începe cu cartea pe care ai lăsat-o la jumătate.",
   "QR code: scan with your iPhone’s camera to open Novelwave on the App Store": "Cod QR: scanează-l cu camera iPhone-ului ca să deschizi Novelwave în App Store",
   "Requires iOS&nbsp;17, iPadOS&nbsp;17 or watchOS&nbsp;11 or later.": "Necesită iOS&nbsp;17, iPadOS&nbsp;17 sau watchOS&nbsp;11 ori o versiune ulterioară.",
   "© 2026 Novelwave. Made by Mihai Petrenco.": "© 2026 Novelwave. Creat de Mihai Petrenco.",
@@ -118,5 +117,6 @@
   "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Continuă de unde ai rămas sau răsfoiește-ți rafturile, iar restul cere-i lui Siri.",
   "Book details": "Detaliile cărții",
   "Change a book’s title, author and cover, with artwork from Photos or Files.": "Schimbă titlul, autorul și coperta unei cărți, cu imagini din Poze sau Fișiere.",
-  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> Comenzile de care are nevoie o carte audio."
+  "<span class=\"eyebrow\">Player</span> The controls an audiobook needs.": "<span class=\"eyebrow\">Player</span> Comenzile de care are nevoie o carte audio.",
+  "Got audiobooks of your own?": "Ai propriile cărți audio?"
 }
