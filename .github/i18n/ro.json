@@ -44,7 +44,6 @@
   "<strong>Find any book.</strong> Search titles, authors and shelves, or show only what you’re in the middle of.": "<strong>Găsește orice carte.</strong> Caută după titlu, autor și raft, sau arată doar ce asculți acum.",
   "Apple Watch": "Apple Watch",
   "<span class=\"eyebrow\">Apple Watch</span> Leave the phone at home.": "<span class=\"eyebrow\">Apple Watch</span> Lasă telefonul acasă.",
-  "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and steer it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Trimite o carte pe Apple Watch înainte de alergare, sau lasă iPhone-ul în buzunar și controlează-l de la încheietură. <a href=\"apple-watch-audiobooks.html\">Cum funcționează pe Apple Watch</a>",
   "Novelwave on Apple Watch": "Novelwave pe Apple Watch",
   "Novelwave’s Home on Apple Watch, with the books you’re listening to and how long each has left": "Ecranul Acasă din Novelwave pe Apple Watch, cu cărțile pe care le asculți și cât mai durează fiecare",
   "Your books, with the time left in each": "Cărțile tale, cu timpul rămas din fiecare",
@@ -54,7 +53,6 @@
   "Speed, sleep timer and chapters": "Viteză, temporizator și capitole",
   "CarPlay and Siri": "CarPlay și Siri",
   "<span class=\"eyebrow\">CarPlay and Siri</span> Hands on the wheel.": "<span class=\"eyebrow\">CarPlay și Siri</span> Mâinile pe volan.",
-  "Carry on where you left off, or browse your shelves. Then just ask.": "Continuă de unde ai rămas sau răsfoiește-ți rafturile. Apoi doar cere.",
   "“Skip back 30 seconds.”": "„Dă înapoi 30 de secunde.”",
   "“Next chapter.”": "„Capitolul următor.”",
   "“Stop at the end of this chapter.”": "„Oprește la finalul acestui capitol.”",
@@ -69,8 +67,6 @@
   "Now Playing on your Home Screen, and controls in Control&nbsp;Center.": "Ce rulează pe ecranul principal, și comenzi în centrul de&nbsp;control.",
   "Listening stats": "Statistici de ascultare",
   "By week, month and year, with a look back every January.": "Pe săptămână, lună și an, cu o retrospectivă în fiecare ianuarie.",
-  "Every detail": "Fiecare detaliu",
-  "Titles, authors and covers from Photos or Files, yours to change.": "Titluri, autori și coperți din Poze sau Fișiere, cum vrei tu.",
   "Export": "Export",
   "Your whole library to Files, bookmarks and notes included.": "Toată biblioteca ta în Fișiere, cu marcaje și notițe cu tot.",
   "Spotlight": "Spotlight",
@@ -118,5 +114,9 @@
   "Roadmap": "Roadmap",
   "Support": "Support",
   "The Player on The Alchemist, in Part One, with buttons that skip by chapter and a bar a third of the way through it": "Playerul cu The Alchemist, la „Part One”, cu butoane care sar de la un capitol la altul și o bară la o treime din capitol",
-  "Skip by chapter and see how far into one you are. The full list is a tap away.": "Sari de la un capitol la altul și vezi cât ai ascultat din fiecare. Lista completă e la o atingere distanță."
+  "Skip by chapter and see how far into one you are. The full list is a tap away.": "Sari de la un capitol la altul și vezi cât ai ascultat din fiecare. Lista completă e la o atingere distanță.",
+  "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Trimite o carte pe Apple Watch înainte de alergare, sau lasă iPhone-ul în buzunar și controlează-l de la încheietură. <a href=\"apple-watch-audiobooks.html\">Cum funcționează pe Apple Watch</a>",
+  "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Continuă de unde ai rămas sau răsfoiește-ți rafturile, iar restul cere-i lui Siri.",
+  "Book details": "Detaliile cărții",
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Schimbă titlul, autorul și coperta unei cărți, cu imagini din Poze sau Fișiere."
 }

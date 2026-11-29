@@ -44,7 +44,6 @@
   "<strong>Find any book.</strong> Search titles, authors and shelves, or show only what you’re in the middle of.": "<strong>Trova qualsiasi libro.</strong> Cerca per titolo, autore e scaffale, o mostra solo quelli che stai ascoltando.",
   "Apple Watch": "Apple Watch",
   "<span class=\"eyebrow\">Apple Watch</span> Leave the phone at home.": "<span class=\"eyebrow\">Apple Watch</span> Lascia il telefono a casa.",
-  "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and steer it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Manda un libro sul tuo Apple Watch prima di correre, o tieni l’iPhone in tasca e controllalo dal polso. <a href=\"apple-watch-audiobooks.html\">Come funziona su Apple Watch</a>",
   "Novelwave on Apple Watch": "Novelwave su Apple Watch",
   "Novelwave’s Home on Apple Watch, with the books you’re listening to and how long each has left": "La Home di Novelwave su Apple Watch, con i libri che stai ascoltando e quanto manca alla fine di ciascuno",
   "Your books, with the time left in each": "I tuoi libri, con il tempo che resta a ciascuno",
@@ -54,7 +53,6 @@
   "Speed, sleep timer and chapters": "Velocità, timer e capitoli",
   "CarPlay and Siri": "CarPlay e Siri",
   "<span class=\"eyebrow\">CarPlay and Siri</span> Hands on the wheel.": "<span class=\"eyebrow\">CarPlay e Siri</span> Mani sul volante.",
-  "Carry on where you left off, or browse your shelves. Then just ask.": "Riprendi da dove eri rimasto, o sfoglia i tuoi scaffali. Poi basta chiedere.",
   "“Skip back 30 seconds.”": "«Torna indietro di 30 secondi.»",
   "“Next chapter.”": "«Capitolo successivo.»",
   "“Stop at the end of this chapter.”": "«Fermati alla fine di questo capitolo.»",
@@ -69,8 +67,6 @@
   "Now Playing on your Home Screen, and controls in Control&nbsp;Center.": "In riproduzione sulla schermata Home, e i controlli nel Centro di&nbsp;Controllo.",
   "Listening stats": "Statistiche di ascolto",
   "By week, month and year, with a look back every January.": "Per settimana, mese e anno, con un riepilogo ogni gennaio.",
-  "Every detail": "Ogni dettaglio",
-  "Titles, authors and covers from Photos or Files, yours to change.": "Titoli, autori e copertine da Foto o File, come preferisci.",
   "Export": "Esporta",
   "Your whole library to Files, bookmarks and notes included.": "Tutta la tua libreria in File, segnalibri e note compresi.",
   "Spotlight": "Spotlight",
@@ -118,5 +114,9 @@
   "Roadmap": "Roadmap",
   "Support": "Support",
   "The Player on The Alchemist, in Part One, with buttons that skip by chapter and a bar a third of the way through it": "Il player su The Alchemist, in «Part One», con i pulsanti che saltano da un capitolo all’altro e una barra a un terzo del capitolo",
-  "Skip by chapter and see how far into one you are. The full list is a tap away.": "Salta da un capitolo all’altro e vedi a che punto sei di ognuno. L’elenco completo è a un tocco."
+  "Skip by chapter and see how far into one you are. The full list is a tap away.": "Salta da un capitolo all’altro e vedi a che punto sei di ognuno. L’elenco completo è a un tocco.",
+  "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Manda un libro sul tuo Apple Watch prima di correre, o tieni l’iPhone in tasca e controllalo dal polso. <a href=\"apple-watch-audiobooks.html\">Come funziona su Apple Watch</a>",
+  "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Riprendi da dove eri rimasto o sfoglia i tuoi scaffali, e chiedi il resto a Siri.",
+  "Book details": "Dettagli del libro",
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Cambia titolo, autore e copertina di un libro, con immagini da Foto o File."
 }

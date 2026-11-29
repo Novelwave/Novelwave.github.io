@@ -44,7 +44,6 @@
   "<strong>Find any book.</strong> Search titles, authors and shelves, or show only what you’re in the middle of.": "<strong>Любая книга найдётся.</strong> Ищите по названию, автору и полке или показывайте только то, что слушаете сейчас.",
   "Apple Watch": "Apple Watch",
   "<span class=\"eyebrow\">Apple Watch</span> Leave the phone at home.": "<span class=\"eyebrow\">Apple Watch</span> Оставьте телефон дома.",
-  "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and steer it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Отправьте книгу на Apple Watch перед пробежкой или оставьте iPhone в кармане и управляйте им с запястья. <a href=\"apple-watch-audiobooks.html\">Как это работает на Apple Watch</a>",
   "Novelwave on Apple Watch": "Novelwave на Apple Watch",
   "Novelwave’s Home on Apple Watch, with the books you’re listening to and how long each has left": "Главный экран Novelwave на Apple Watch: книги, которые вы слушаете, и сколько осталось у каждой",
   "Your books, with the time left in each": "Ваши книги и сколько осталось в каждой",
@@ -54,7 +53,6 @@
   "Speed, sleep timer and chapters": "Скорость, таймер сна и главы",
   "CarPlay and Siri": "CarPlay и Siri",
   "<span class=\"eyebrow\">CarPlay and Siri</span> Hands on the wheel.": "<span class=\"eyebrow\">CarPlay и Siri</span> Руки — на руле.",
-  "Carry on where you left off, or browse your shelves. Then just ask.": "Продолжайте с того же места или листайте полки. А дальше просто попросите.",
   "“Skip back 30 seconds.”": "«Назад на 30 секунд».",
   "“Next chapter.”": "«Следующая глава».",
   "“Stop at the end of this chapter.”": "«Остановись в конце этой главы».",
@@ -69,8 +67,6 @@
   "Now Playing on your Home Screen, and controls in Control&nbsp;Center.": "Что играет — на экране «Домой», а кнопки управления — в Пункте&nbsp;управления.",
   "Listening stats": "Статистика прослушивания",
   "By week, month and year, with a look back every January.": "По неделям, месяцам и годам, с итогами каждый январь.",
-  "Every detail": "Любая деталь",
-  "Titles, authors and covers from Photos or Files, yours to change.": "Названия, авторы и обложки из Фото или Файлов — как вам нравится.",
   "Export": "Экспорт",
   "Your whole library to Files, bookmarks and notes included.": "Вся библиотека в Файлы, вместе с закладками и заметками.",
   "Spotlight": "Spotlight",
@@ -118,5 +114,9 @@
   "Roadmap": "Roadmap",
   "Support": "Support",
   "The Player on The Alchemist, in Part One, with buttons that skip by chapter and a bar a third of the way through it": "Плеер с The Alchemist на главе «Part One»: кнопки перехода между главами и полоса, пройденная на треть",
-  "Skip by chapter and see how far into one you are. The full list is a tap away.": "Переходите от главы к главе и смотрите, сколько осталось в текущей. Полный список — в одно касание."
+  "Skip by chapter and see how far into one you are. The full list is a tap away.": "Переходите от главы к главе и смотрите, сколько осталось в текущей. Полный список — в одно касание.",
+  "Send a book to your Apple Watch before a run, or keep your iPhone in your pocket and control it from your wrist. <a href=\"apple-watch-audiobooks.html\">How it works on Apple Watch</a>": "Отправьте книгу на Apple Watch перед пробежкой или оставьте iPhone в кармане и управляйте им с запястья. <a href=\"apple-watch-audiobooks.html\">Как это работает на Apple Watch</a>",
+  "Pick up where you left off or browse your shelves, and ask Siri for the rest.": "Продолжайте с того же места или листайте полки, а остальное попросите у Siri.",
+  "Book details": "Сведения о книге",
+  "Change a book’s title, author and cover, with artwork from Photos or Files.": "Меняйте название, автора и обложку книги, с картинками из Фото или Файлов."
 }
